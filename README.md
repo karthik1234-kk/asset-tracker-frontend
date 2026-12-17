@@ -10,5 +10,6 @@ copy .env.example .env     (set VITE_API_URL=https://<backend>.onrender.com/api)
 npm run dev                (http://localhost:5173)
 
 ## Live links
-- Frontend: <add after deployment>
-- Backend: <add your Render URL>
+- Frontend: https://asset-tracker-frontend-bice.vercel.app
+- Backend: https://asset-tracker-backend-mz8f.onrender.com
+
