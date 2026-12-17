@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f3f5fa; color: #1f2937; }
+.bar { display: flex; justify-content: space-between; align-items: center; background: #1f3a6e; color: #fff; padding: 12px 24px; }
+.bar h1 { font-size: 18px; margin: 0; }
+.who { margin-right: 12px; font-size: 14px; }
+main { max-width: 1100px; margin: 20px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 10px; padding: 16px 20px; margin-bottom: 18px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+.card h3 { margin-top: 0; }
+.auth { max-width: 380px; margin: 70px auto; }
+form { display: flex; flex-direction: column; gap: 10px; }
+form.row { flex-direction: row; flex-wrap: wrap; }
+input, select { padding: 8px 10px; border: 1px solid #cbd2e0; border-radius: 6px; font-size: 14px; }
+button { background: #1f3a6e; color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-size: 14px; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.danger { background: #b42318; }
+button.ghost { background: transparent; color: inherit; border: 1px solid currentColor; }
+.bar button.ghost { color: #fff; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e5e8f0; }
+.empty { text-align: center; color: #8a93a6; }
+.acts { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.badge { padding: 2px 8px; border-radius: 12px; font-size: 12px; font-weight: 600; background: #e5e8f0; }
+.badge.AVAILABLE, .badge.RETURNED { background: #d1fadf; color: #05603a; }
+.badge.REQUESTED { background: #fef0c7; color: #93370d; }
+.badge.ASSIGNED { background: #d1e0ff; color: #1849a9; }
+.badge.MAINTENANCE, .badge.REJECTED, .badge.UNASSIGNED { background: #fee4e2; color: #912018; }
+.notice { padding: 10px 14px; border-radius: 6px; margin-bottom: 14px; font-size: 14px; }
+.notice.ok { background: #d1fadf; color: #05603a; }
+.notice.err { background: #fee4e2; color: #912018; }
