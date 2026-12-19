@@ -11,5 +11,5 @@ npm run dev                (http://localhost:5173)
 
 ## Live links
 - Frontend: https://asset-tracker-frontend-bice.vercel.app
-- Backend: https://asset-tracker-backend-mz8f.onrender.com
+- Backend: https://asset-tracker-backend-1.onrender.com
 
